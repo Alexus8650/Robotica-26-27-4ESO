@@ -412,10 +412,14 @@ En este vídeo podemos ver que juego con el límite moviendo el potenciómetro y
 | [![](https://img.youtube.com/vi/AflhOGCzDOw/0.jpg)](https://www.youtube.com/watch?v=AflhOGCzDOw) |
 
 
+# Reto 9: Servomotor-Basics
+Este es el primer reto con el servomotor. Este servirá para entrarnos en su funcionamiento, uso y programación.
+
+Un servomotor es un componente que se parece mucho a un motor normal. Pero tiene una clara diferencia, el giro. Un motor tiene un giro 360º y continuo (Puede girar indefiinidamente). Sin embargo, un servomotor, tiene un tope hasta cierto grado, se puede mover hasta cierta amplitud, en el caso de los que usaremos es de 180º.
+En la programación también es distinto. En un motor le dices que se mueva, ya sea para adelante o para atrás. En un servo motor le dices que se ponga en una posición, desde 0º a 180º en mi caso, y el servo va a esa posición y cuando está en ella se para hasta nueva orden.
 
 
-
-
+## Montaje
 
 
 
