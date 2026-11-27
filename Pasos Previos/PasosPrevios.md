@@ -420,9 +420,11 @@ En la programación también es distinto. En un motor le dices que se mueva, ya 
 
 
 ## Montaje
+El montaje
 
-
-
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/db3f24ae2a7ea1016e70a538b6173bf5295ac7ed/Pasos%20Previos/Im%C3%A1genes/Codigo%20reto%209.PNG" />
+</p>
 
 
 
