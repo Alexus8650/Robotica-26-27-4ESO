@@ -511,9 +511,33 @@ Este reto convina lo más difícil de Arduino, los servomotores y el ultrasonido
 
 
 ## Montaje
+Este montaje es igual que el anterior solo que sustituyendo el potenciómetro con el ultrasonidos.
+
 <p align="center">
 <img width="500" height="300" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/80baac0d976208fe27f6e60f3010bd563bf9e1ca/Pasos%20Previos/Im%C3%A1genes/Montaje%20reto%2012.png" />
 </p>
+
+
+## Programa
+
+
+<p align="center">
+<img width="500" height="300" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/6d1f594660b4655a572224bc40586d01c1202e7b/Pasos%20Previos/Im%C3%A1genes/C%C3%B1odigo%20reto%2012.png" />
+</p>
+
+
+## Resultado
+
+| Vídeo explicativo |
+|----------|
+| [![](https://img.youtube.com/vi/tZlz0uRBQOA/0.jpg)](https://www.youtube.com/watch?v=tZlz0uRBQOA) |
+
+
+
+
+
+
+
 
 
 
