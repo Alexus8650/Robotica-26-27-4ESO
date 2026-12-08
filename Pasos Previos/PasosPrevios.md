@@ -476,6 +476,7 @@ Añadimos la biblioteca del servomotor y creamos la variable Servo. También hac
 Este reto consistirá en controlar un servomotor con un potenciómetro.
 
 ## Montaje
+El montaje es igual que el anterior solo que con un potenciómetro implementado para el control del servomotor.
 
 <p align="center">
 <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/071eef834de0ffed3ba143ed27f218a1bc929cd7/Pasos%20Previos/Im%C3%A1genes/Montaje%20c%C3%B3digo%2011.PNG" />
@@ -483,6 +484,14 @@ Este reto consistirá en controlar un servomotor con un potenciómetro.
 
 
 ## Programa
+El programa empieza como todos los anteriores: la librería y la variable servo. Después uso 4 variables:
+- Pinpot: para cambiar el pin del potenciómetro.
+- Pospot: Para identificar la posición del potenciómtro.
+- Mappot: Para el mapeo de datos del potenciómetro al servomotor.
+- Pinservo: Para cambiar el pin del servo
+- También tengo la variable de "Grados" pero no la utilizo, se me olvidó borrarla del reto anterior.
+
+En el void sutup adjudico el pin del servo al servo. En el void loop pongo el valor del potenciómetro en "Podpot" y a este valor le hago un mapeo, que lo pongo en la variable "Mapot". Y este valor se lo pongo al servo.
 
 <p align="center">
 <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/071eef834de0ffed3ba143ed27f218a1bc929cd7/Pasos%20Previos/Im%C3%A1genes/C%C3%B3digo%20reto%2011.PNG" />
@@ -490,7 +499,11 @@ Este reto consistirá en controlar un servomotor con un potenciómetro.
 
 
 ## Resultado
+Conforme giro el potenciómetro el servomotor se gira a proporción. Pondría de ejemplo el reto, pero tengo un diseño hecho de 5 potenciómetros vinculados a 5 servomotores, tiene el mismo montaje y el mismo programa pero multiplicado por 5.
 
+| Montaje | Programa | Vídeo explicativo |
+|----------|----------|----------|
+| <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/623bb2dcccf7cc742594869d1f9ba9fcb6dbe4e6/Pasos%20Previos/Im%C3%A1genes/montaje%20reto%2011.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ab7e5c422bd629046de89d0f4e373b0a9c37a7eb/Pasos%20Previos/Im%C3%A1genes/Programa%20reto%20112.png" /> <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ab7e5c422bd629046de89d0f4e373b0a9c37a7eb/Pasos%20Previos/Im%C3%A1genes/Preograma%20dreto%20113.png" /> | [![](https://img.youtube.com/vi/vG9H3uKhWRg/0.jpg)](https://www.youtube.com/watch?v=vG9H3uKhWRg) |
 
 
 
