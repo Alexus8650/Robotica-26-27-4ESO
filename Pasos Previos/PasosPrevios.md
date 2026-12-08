@@ -412,26 +412,79 @@ En este vídeo podemos ver que juego con el límite moviendo el potenciómetro y
 | [![](https://img.youtube.com/vi/AflhOGCzDOw/0.jpg)](https://www.youtube.com/watch?v=AflhOGCzDOw) |
 
 
-# Reto 10: Servomotor-Funcion"for"
-Este es el primer reto con el servomotor. Este servirá para entrarnos en su funcionamiento, uso y programación.
+# Reto 9; Servomotor-Basics
+Este es el primer reto con el servomotor. Este reto servirá para entrarnos en su funcionamiento, uso y programación.
 
 Un servomotor es un componente que se parece mucho a un motor normal. Pero tiene una clara diferencia, el giro. Un motor tiene un giro 360º y continuo (Puede girar indefiinidamente). Sin embargo, un servomotor, tiene un tope hasta cierto grado, se puede mover hasta cierta amplitud, en el caso de los que usaremos es de 180º.
 En la programación también es distinto. En un motor le dices que se mueva, ya sea para adelante o para atrás. En un servo motor le dices que se ponga en una posición, desde 0º a 180º en mi caso, y el servo va a esa posición y cuando está en ella se para hasta nueva orden.
 
+En este reto tendremos que hacer que cada segundo cambie de posición el servomotor, que pase de 0º a 90º y después a 180º, con un segundo entre paso y paso.
+
 
 ## Montaje
-El montaje
+El montaje es muy sencillo, solo tiene un servomotor. El cual tiene un positivo y negativo y un puerto de control que va a un pin digital con virgulilla, ya que tiene que (digitalmente) controlar varios números.
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/071eef834de0ffed3ba143ed27f218a1bc929cd7/Pasos%20Previos/Im%C3%A1genes/Montaje%2010.PNG" />
+</p>
+
+
+## Programa
+El programa empieza con una librería para poder controlar el servomotor mucho más sencillo y rápido. Después creamos la variable de un servo y la llamamos servo para no confundirnos. En el "void setup" unimos al servo al pin 10 (este pin tiene virgulilla). En el "void loop" le escribimos al servo para que se ponga en la posición 0º, después de un delay de dos segundos, que se ponga en la posición 90º, y después de otra pausa de dos segundos que se ponga en la posición 180º y vuelta a empezar, después claramente de esperar dos segundos más.
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/6888ab03f3783ece9c3764ff19348259835d561b/Pasos%20Previos/Im%C3%A1genes/Codigo%20reto%209.png" />
+</p>
+
+
+## Resusltado
+El resultado es que cada 2s cambia de posición a la siguiente:
+
+| 0º | 90º | 180º |
+|-----|-----|-----|
+| <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%200%C2%BA.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%2090%20%C2%BA.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%20180%C2%BA.png" /> |
+
+
+# Reto 10: Servomotor-Funcion"for"
+En este reto tendremos que hacer que que un servo motor vaya girando grado a grado y cuando esté en su tope girar al otro lado y así sucesivamente. 
+
+
+## Montaje
+Es el mismo montaje que el reto anterior.
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/071eef834de0ffed3ba143ed27f218a1bc929cd7/Pasos%20Previos/Im%C3%A1genes/Montaje%2010.PNG" />
+</p>
+
+
+## Programa
 
 <p align="center">
 <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/db3f24ae2a7ea1016e70a538b6173bf5295ac7ed/Pasos%20Previos/Im%C3%A1genes/Codigo%20reto%209.PNG" />
 </p>
 
 
+## Resultado
 
 
+# Reto 11: Servomotor-potenciómetro
+Este reto consistirá en controlar un servomotor con un potenciómetro.
+
+## Montaje
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/071eef834de0ffed3ba143ed27f218a1bc929cd7/Pasos%20Previos/Im%C3%A1genes/Montaje%20c%C3%B3digo%2011.PNG" />
+</p>
 
 
+## Programa
 
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/071eef834de0ffed3ba143ed27f218a1bc929cd7/Pasos%20Previos/Im%C3%A1genes/C%C3%B3digo%20reto%2011.PNG" />
+</p>
+
+
+## Resultado
 
 
 
