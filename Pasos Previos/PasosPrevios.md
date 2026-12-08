@@ -519,7 +519,16 @@ Este montaje es igual que el anterior solo que sustituyendo el potenciómetro co
 
 
 ## Programa
+Este programa empieza con las dos bibliotecas, ultrasonidos y servomotor. Después todas las variables:
+- Servo
+- El pin del servo
+- El pin del trigger del ultrasonidos
+- El pin del echo del ultrasonidos
+- El mapeo del ultrasonidos
+- La distancia que mide el ultrasonidos
+- La variable del Ultrasonidos en sí
 
+Después, en el setup, asociamos el pin del servo al servo. Y en el loop, leemos el ultrasonidos, lo mapeamos a los valores del servo y le decimos al servo que se ponga ahí.
 
 <p align="center">
 <img width="500" height="500" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/6d1f594660b4655a572224bc40586d01c1202e7b/Pasos%20Previos/Im%C3%A1genes/C%C3%B1odigo%20reto%2012.png" />
