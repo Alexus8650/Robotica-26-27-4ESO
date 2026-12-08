@@ -503,7 +503,7 @@ Conforme giro el potenciómetro el servomotor se gira a proporción. Pondría de
 
 | Montaje | Programa | Vídeo explicativo |
 |----------|----------|----------|
-| <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/623bb2dcccf7cc742594869d1f9ba9fcb6dbe4e6/Pasos%20Previos/Im%C3%A1genes/montaje%20reto%2011.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ab7e5c422bd629046de89d0f4e373b0a9c37a7eb/Pasos%20Previos/Im%C3%A1genes/Programa%20reto%20112.png" /> <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ab7e5c422bd629046de89d0f4e373b0a9c37a7eb/Pasos%20Previos/Im%C3%A1genes/Preograma%20dreto%20113.png" /> | [![](https://img.youtube.com/vi/vG9H3uKhWRg/0.jpg)](https://www.youtube.com/watch?v=vG9H3uKhWRg) |
+| <img width="500" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/623bb2dcccf7cc742594869d1f9ba9fcb6dbe4e6/Pasos%20Previos/Im%C3%A1genes/montaje%20reto%2011.png" /> | <img width="200" height="600" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ab7e5c422bd629046de89d0f4e373b0a9c37a7eb/Pasos%20Previos/Im%C3%A1genes/Programa%20reto%20112.png" /> <img width="300" height="600" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ab7e5c422bd629046de89d0f4e373b0a9c37a7eb/Pasos%20Previos/Im%C3%A1genes/Preograma%20dreto%20113.png" /> | [![](https://img.youtube.com/vi/vG9H3uKhWRg/0.jpg)](https://www.youtube.com/watch?v=vG9H3uKhWRg) |
 
 
 
