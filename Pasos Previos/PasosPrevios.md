@@ -442,7 +442,7 @@ El resultado es que cada 2s cambia de posición a la siguiente:
 
 | 0º | 90º | 180º |
 |-----|-----|-----|
-| <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%200%C2%BA.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%2090%20%C2%BA.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%20180%C2%BA.png" /> |
+| <img width="300" height="500" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%200%C2%BA.png" /> | <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%2090%20%C2%BA.png" /> | <img width="300" height="500" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d76ece21dc6149d8c0e7013e70545a00ec95ff49/Pasos%20Previos/Im%C3%A1genes/Servo%20180%C2%BA.png" /> |
 
 
 # Reto 10: Servomotor-Funcion"for"
