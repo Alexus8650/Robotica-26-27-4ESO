@@ -458,6 +458,7 @@ Es el mismo montaje que el reto anterior.
 
 
 ## Programa
+Añadimos la biblioteca del servomotor y creamos la variable Servo. También hacemos una variable al pin en el que ponemos el servo por si queremos cambiarlo y otra para controlar el grado en el que se ponga el servo. En el "void setup" declaramos el pin del servo al servo. Y en el "void loop" implementamos una función nueva: El "for". El for es una función que permite hacer lo que le digamos si se cumple una condición y lo podemos parar cuando pase otra cosa iniciando el for cuando suceda otra cosa. En este caso hago un for, le digo que empieze cuando el grado sea 0, mientras su grado sea menos de 180 le sumará 1 al grado. Cuando sea 180 el for terminará porque el grado no será menos que 180. Entonces está otro for para hacer justo lo contrario, ir poco a poco quitandole uno hasta que sea 0. Entonces volverá al primer for para subirlo a 180 y así constantemente.
 
 <p align="center">
 <img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/db3f24ae2a7ea1016e70a538b6173bf5295ac7ed/Pasos%20Previos/Im%C3%A1genes/Codigo%20reto%209.PNG" />
@@ -465,6 +466,7 @@ Es el mismo montaje que el reto anterior.
 
 
 ## Resultado
+
 
 
 # Reto 11: Servomotor-potenciómetro
