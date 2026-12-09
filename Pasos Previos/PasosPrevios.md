@@ -414,7 +414,7 @@ En este vídeo podemos ver que juego con el límite moviendo el potenciómetro y
 | [![](https://img.youtube.com/vi/AflhOGCzDOw/0.jpg)](https://www.youtube.com/watch?v=AflhOGCzDOw) |
 
 
-# Reto 9; Servomotor-Basics
+# Reto 9: Servomotor-Basics
 Este es el primer reto con el servomotor. Este reto servirá para entrarnos en su funcionamiento, uso y programación.
 
 Un servomotor es un componente que se parece mucho a un motor normal. Pero tiene una clara diferencia, el giro. Un motor tiene un giro 360º y continuo (Puede girar indefiinidamente). Sin embargo, un servomotor, tiene un tope hasta cierto grado, se puede mover hasta cierta amplitud, en el caso de los que usaremos es de 180º.
@@ -432,6 +432,12 @@ El montaje es muy sencillo, solo tiene un servomotor. El cual tiene un positivo 
 
 
 ## Programa
+Diagrama explicativo:
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/318713310ce8a5918ab2399254c46d197909cc31/Pasos%20Previos/Im%C3%A1genes/Sin%20t%C3%ADtulo.png" />
+</p>
+
 El programa empieza con una librería para poder controlar el servomotor mucho más sencillo y rápido. Después creamos la variable de un servo y la llamamos servo para no confundirnos. En el "void setup" unimos al servo al pin 10 (este pin tiene virgulilla). En el "void loop" le escribimos al servo para que se ponga en la posición 0º, después de un delay de dos segundos, que se ponga en la posición 90º, y después de otra pausa de dos segundos que se ponga en la posición 180º y vuelta a empezar, después claramente de esperar dos segundos más.
 
 <p align="center">
