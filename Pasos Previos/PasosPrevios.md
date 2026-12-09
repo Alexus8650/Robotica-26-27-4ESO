@@ -2,6 +2,8 @@
 Este trabajo será sencillo, nos ayudará a recordar todo desde el verano. El objetivo final es programar una placa Arduino con la idea de hacer prácticas con muchos componentes compatibles con Arduino.
 
 > Se organizará en "Retos", un reto es una práctica. Empecemos con el primero.
+>
+> Todo el contenido de este apartado tiene una licencia de dominio público.
 
 
 # Reto 1: Doble intermitente
