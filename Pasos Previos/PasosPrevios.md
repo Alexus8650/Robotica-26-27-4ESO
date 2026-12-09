@@ -435,7 +435,7 @@ El montaje es muy sencillo, solo tiene un servomotor. El cual tiene un positivo 
 Diagrama explicativo:
 
 <p align="center">
-<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/318713310ce8a5918ab2399254c46d197909cc31/Pasos%20Previos/Im%C3%A1genes/Sin%20t%C3%ADtulo.png" />
+<img width="800" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/318713310ce8a5918ab2399254c46d197909cc31/Pasos%20Previos/Im%C3%A1genes/Sin%20t%C3%ADtulo.png" />
 </p>
 
 El programa empieza con una librería para poder controlar el servomotor mucho más sencillo y rápido. Después creamos la variable de un servo y la llamamos servo para no confundirnos. En el "void setup" unimos al servo al pin 10 (este pin tiene virgulilla). En el "void loop" le escribimos al servo para que se ponga en la posición 0º, después de un delay de dos segundos, que se ponga en la posición 90º, y después de otra pausa de dos segundos que se ponga en la posición 180º y vuelta a empezar, después claramente de esperar dos segundos más.
