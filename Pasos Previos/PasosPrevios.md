@@ -316,7 +316,7 @@ El diodo se conecta al pin nueve con una resistencia en serie.
 
 
 ## Programa
-Diagrama de flujo explicativo:
+En este reto, como implementamos una pregunta, debemos añadir otra forma al diagrama de flujo, un rombo. Esta forma nos permite poner una pregunta dentro y responder con sí o no y seguir el programa a partir de ahí. Este es el diagrama de flujo resultante:
 
 <p align="center">
 <img alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/29d1190d585b26c62be0ca4db590b46484405a90/Pasos%20Previos/Im%C3%A1genes/DiagramaReto6.png" />
@@ -502,7 +502,7 @@ El montaje es igual que el anterior solo que con un potenciómetro implementado 
 
 
 ## Programa
-Diagrama explicaqtivo:
+Diagrama explicativo:
 
 <p align="center">
 <img width="550" height="700" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/15b8674440f916cb01828a160c4f59651ba29b29/Pasos%20Previos/Im%C3%A1genes/reto%2011%20diagrama.png" />
