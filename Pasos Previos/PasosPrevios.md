@@ -536,7 +536,7 @@ Este montaje es igual que el anterior solo que sustituyendo el potenciómetro co
 Diagrama explicativo:
 
 <p align="center">
-<img width="500" height="300" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d334ac2e284d970baadef0658e60fbba47cdb99b/Pasos%20Previos/Im%C3%A1genes/reto%2012%20diagrama.png" />
+<img width="500" height="800" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/d334ac2e284d970baadef0658e60fbba47cdb99b/Pasos%20Previos/Im%C3%A1genes/reto%2012%20diagrama.png" />
 </p>
 
 Este programa empieza con las dos bibliotecas, ultrasonidos y servomotor. Después todas las variables:
