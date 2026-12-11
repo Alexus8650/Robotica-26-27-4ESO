@@ -223,7 +223,7 @@ El programa se basa en el anterior, pero tiene más complejidad.
 Diagrama de flujo explicativo:
 
 <p align="center">
-<img alt="download" src="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" />
+<img alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/75e8fc0b15db4e400cd155a5a52d63ef71b2f6f0/Pasos%20Previos/Im%C3%A1genes/Diagrama%20Reto4.png" />
 </p>
 
 Para empezar tiene 3 variables:
@@ -505,7 +505,7 @@ El montaje es igual que el anterior solo que con un potenciómetro implementado 
 Diagrama explicaqtivo:
 
 <p align="center">
-<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/15b8674440f916cb01828a160c4f59651ba29b29/Pasos%20Previos/Im%C3%A1genes/reto%2011%20diagrama.png" />
+<img width="550" height="700" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/15b8674440f916cb01828a160c4f59651ba29b29/Pasos%20Previos/Im%C3%A1genes/reto%2011%20diagrama.png" />
 </p>
 
 El programa empieza como todos los anteriores: la librería y la variable servo. Después uso 4 variables:
