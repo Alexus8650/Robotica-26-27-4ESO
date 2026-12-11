@@ -96,12 +96,16 @@ El resultado final de este void traducido a nuestro idioma sería:
 
 En el programa de verdad se pone HIGH o LOW (1 o 0) para dar o quitar corriente. Y por supuesto al final de cada línea un punto y coma ( ; ).
 
-Aquí tenemos un diagrama de flujo explicativo:
+Un diagrama de flujo no deja de ser una forma visual y esquemática de representar un programa. De aquí en adelante, usaré los diagramas de flujo para representar el programa esquemáticamente antes de enseñar o explicar el programa en código para que os podáis hacer una idea de lo que puede ir y hacer. Aquí tenéis el de este reto, muy sencillo como podéis ver:
 
 <p align="center">
 <img alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/29d1190d585b26c62be0ca4db590b46484405a90/Pasos%20Previos/Im%C3%A1genes/DiagramaReto1.png" />
 </p>
 
+Estos diagramas de flujo tienen tres partes: las formas, el texto y las flechas.
+- Las flechas: Guían la dirección de la ejecución del programa.
+- El texto: Explica de manera abreviada y con palabras coloquiales la línea o líneas de código que esté explicando.
+- Las formas: Depende de la forma en a que esté el texto significará una cosa u otra. Las que he usado en este diagrama son tres: Los Óvalos, se usan para iniciar el programa, en el cual se pone el nombre del programa. Los rectángulos, que se usan para un proceso interno, como denominar algo o leer algo. Y los Rectángulos con onda, estos tienen una onda en la parte inferior y se usan para un proceso externo como mover un motor, en general, para usar actuadores.
 
 ## Resultado
 El resultado es el expuesto en el programa se van encendiendo y apagando alternativamente cada segundo los dos diodos leds.
@@ -175,7 +179,7 @@ Aquí tenemos el montaje en vida real:
 
 
 ## Programa
-Diagrama de flujo explicativo:
+En este diagrama añadimos una forma de romboide, esta sirve para datos, como variables o para expresarlos. Aquí está en diagrama:
 
 <p align="center">
 <img alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/29d1190d585b26c62be0ca4db590b46484405a90/Pasos%20Previos/Im%C3%A1genes/DiagramaReto3.png" />
@@ -498,6 +502,12 @@ El montaje es igual que el anterior solo que con un potenciómetro implementado 
 
 
 ## Programa
+Diagrama explicaqtivo:
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/15b8674440f916cb01828a160c4f59651ba29b29/Pasos%20Previos/Im%C3%A1genes/reto%2011%20diagrama.png" />
+</p>
+
 El programa empieza como todos los anteriores: la librería y la variable servo. Después uso 4 variables:
 - Pinpot: para cambiar el pin del potenciómetro.
 - Pospot: Para identificar la posición del potenciómtro.
